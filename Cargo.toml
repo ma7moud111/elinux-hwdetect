@@ -1,6 +1,6 @@
 [package]
 name = "elinux-hwdetect"
-version = "0.1.0"
+version = "0.1.1"
 edition = "2021"
 description = "A production-ready Rust crate for Embedded Linux hardware detection using read-only /proc and /sys interfaces."
 license = "MIT OR Apache-2.0"
