@@ -1,0 +1,13 @@
+[package]
+name = "elinux-hwdetect"
+version = "0.1.0"
+edition = "2024"
+description = "A production-ready Rust crate for Embedded Linux hardware detection using read-only /proc and /sys interfaces."
+license = "MIT OR Apache-2.0"
+repository = "https://github.com/ma7moud111/elinux-hwdetect" # Placeholder
+readme = "README.md"
+keywords = ["embedded", "linux", "hardware", "yocto"]
+categories = ["embedded", "os::linux-apis"]
+
+[dependencies]
+thiserror = "2.0.16"
